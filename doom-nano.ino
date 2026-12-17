@@ -1,3 +1,13 @@
+/* Doom Game run on an Arduino
+ *  Modified and used by USU IEEE for an arduino project activity
+ *
+ *  Please ensure pinouts and change them if neccessary according to your board
+ *  
+ *  YouTube: @MaxImagination
+ *  
+ *  Original code author: David Ruiz Gutiérrez
+ *  Source: https://github.com/daveruiz/doom-nano.git
+*/
 #include "constants.h"
 #include "level.h"
 #include "sprites.h"

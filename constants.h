@@ -2,12 +2,17 @@
 #define _constants_h
 
 // Key pinout
-#define USE_INPUT_PULLUP
-#define K_LEFT              6
-#define K_RIGHT             7
-#define K_UP                8
-#define K_DOWN              3
-#define K_FIRE              10
+// #define USE_INPUT_PULLUP
+// #define K_LEFT              6
+// #define K_RIGHT             7
+// #define K_UP                8
+// #define K_DOWN              3
+// #define K_FIRE              10
+#define K_LEFT              8
+#define K_RIGHT             11
+#define K_UP                2
+#define K_DOWN              12
+#define K_FIRE              13
 
 // SNES Controller
 // uncomment following line to enable snes controller support
